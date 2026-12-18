@@ -1,0 +1,37 @@
+{
+ "schemat": "symulator-dane/1",
+ "wydanie": "20261218-152450-7b20971b",
+ "utworzono": "2026-12-18T15:24:50.868Z",
+ "pliki": {
+  "symulator_leki.json": {
+   "plik": "symulator_leki.json.enc",
+   "rozmiar": 1704748,
+   "jawny": 16627146
+  },
+  "pacjenci.json": {
+   "plik": "pacjenci.json.enc",
+   "rozmiar": 1130,
+   "jawny": 4791
+  },
+  "symulator_surowce.json": {
+   "plik": "symulator_surowce.json.enc",
+   "rozmiar": 6511,
+   "jawny": 32460
+  },
+  "symulator_wskazania_chpl.json": {
+   "plik": "symulator_wskazania_chpl.json.enc",
+   "rozmiar": 127799,
+   "jawny": 965343
+  },
+  "symulator_ankiety.json": {
+   "plik": "symulator_ankiety.json.enc",
+   "rozmiar": 149416,
+   "jawny": 871244
+  },
+  "symulator_icd10.json": {
+   "plik": "symulator_icd10.json.enc",
+   "rozmiar": 155587,
+   "jawny": 996528
+  }
+ }
+}
